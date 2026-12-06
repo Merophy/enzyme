@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "SOD-323 diode, KiCad D_SOD-323 land; pad 1 = cathode")
+	(descr "SOD-323 diode, KiCad D_SOD-323 land; pad 1 = cathode; tight courtyard +/-1.40 x +/-0.725, cathode bar under the body next to pad 1")
 	(tags "SOD-323")
 	(property "Reference" "REF**"
 		(at 0 -1.85 0)
@@ -56,8 +56,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -1.6 -0.95)
-		(end -1.6 0.95)
+		(start -1.4 -0.725)
+		(end -1.4 0.725)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -66,8 +66,8 @@
 		(uuid "14d3c7e3-424d-4c48-9696-e1af815ca346")
 	)
 	(fp_line
-		(start -1.6 -0.95)
-		(end 1.6 -0.95)
+		(start -1.4 -0.725)
+		(end 1.4 -0.725)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -76,8 +76,8 @@
 		(uuid "25943275-b4f4-458b-968e-4e7d1b18b813")
 	)
 	(fp_line
-		(start -1.6 0.95)
-		(end 1.6 0.95)
+		(start -1.4 0.725)
+		(end 1.4 0.725)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -86,8 +86,8 @@
 		(uuid "b091ffbd-8d7a-4fd2-affc-9bca98ed58c8")
 	)
 	(fp_line
-		(start 1.6 -0.95)
-		(end 1.6 0.95)
+		(start 1.4 -0.725)
+		(end 1.4 0.725)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -222,8 +222,8 @@
 	)
 	(embedded_fonts no)
 	(fp_line
-		(start -1.75 -0.6)
-		(end -1.75 0.6)
+		(start -0.5 -0.5)
+		(end -0.5 0.5)
 		(stroke
 			(width 0.15)
 			(type default)

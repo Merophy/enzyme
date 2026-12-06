@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Pulse JXD1-0001NL gigabit RJ45 magjack, tab up, THT; holes per the Pulse recommended PWB layout (10x 0.90 on 2.54/1.27 grid, 4x LED 1.20, 2x shield 1.60, 2x NPTH posts 3.25); origin = midway between the posts, cable side towards +y")
+	(descr "Pulse JXD1-0001NL gigabit RJ45 magjack, tab up, THT; holes per the Pulse recommended PWB layout (10x 0.90 on 2.54/1.27 grid, 4x LED 1.20, 2x shield 1.60, 2x NPTH posts 3.25); LED pads 1.7x1.5 roundrect (min 0.15 annular in y) to leave a 0.53 mm routing channel between each LED pair; shield pads 1.9x2.6 roundrect (min 0.15 annular in x) to clear the busbar columns beside the jack; origin = midway between the posts, cable side towards +y")
 	(tags "RJ45 8P8C ethernet magjack gigabit Pulse JXD1-0001NL")
 	(property "Reference" "REF**"
 		(at 0 -12 0)
@@ -235,52 +235,58 @@
 		(remove_unused_layers no)
 		(uuid "377f7301-6a6e-4132-ab73-f1b1eb196f48")
 	)
-	(pad "13" thru_hole circle
+	(pad "13" thru_hole roundrect
 		(at -6.785 2.54)
-		(size 1.7 1.7)
+		(size 1.7 1.5)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
 		(uuid "91f9f0c0-5194-4228-9485-d84eb60df105")
 	)
-	(pad "14" thru_hole circle
+	(pad "14" thru_hole roundrect
 		(at -6.785 4.57)
-		(size 1.7 1.7)
+		(size 1.7 1.5)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
 		(uuid "7e46fda3-b37d-4d34-b29e-a7edeca77601")
 	)
-	(pad "11" thru_hole circle
+	(pad "11" thru_hole roundrect
 		(at 6.785 2.54)
-		(size 1.7 1.7)
+		(size 1.7 1.5)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
 		(uuid "32f2e667-eeb8-448e-9b47-9765c1864157")
 	)
-	(pad "12" thru_hole circle
+	(pad "12" thru_hole roundrect
 		(at 6.785 4.57)
-		(size 1.7 1.7)
+		(size 1.7 1.5)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
 		(uuid "2c1ea7d3-ee64-468b-95a3-93d291708299")
 	)
-	(pad "SH" thru_hole circle
+	(pad "SH" thru_hole roundrect
 		(at -7.775 -3.05)
-		(size 2.3 2.3)
+		(size 1.9 2.6)
 		(drill 1.6)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
 		(uuid "c0644279-9796-40c2-a7fd-9a07cf3fdf12")
 	)
-	(pad "SH" thru_hole circle
+	(pad "SH" thru_hole roundrect
 		(at 7.775 -3.05)
-		(size 2.3 2.3)
+		(size 1.9 2.6)
 		(drill 1.6)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
 		(uuid "2e76d05a-77b1-45b1-b693-d76655b593b3")
 	)
 	(pad "" np_thru_hole circle

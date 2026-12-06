@@ -50,7 +50,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(fp_line
 		(start -0.3 -0.4)
 		(end 0.3 -0.4)
@@ -131,10 +131,10 @@
 			(xyz 0 0 0)
 		)
 		(scale
-			(xyz 393.7 393.7 393.7)
+			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -90 -0 -0)
 		)
 	)
 	(model "${KIPRJMOD}/../enzyme/kiCad-solids/Resistors/R-0603-1609.step"

@@ -6329,7 +6329,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5055680681?display=pdf"
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5055680671?display=pdf"
 			(at 0 -19.05 0)
 			(effects
 				(font
@@ -18681,7 +18681,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "USB 3.1 3A 1 Horizontal attachment 16P Female -40℃~+85℃ Type-C SMD USB Connectors ROHS"
+		(property "Description" "USB 3.1 3A 1 Horizontal attachment 16P Female -30℃~+80℃ (SHOU HAN datasheet) Type-C SMD USB Connectors ROHS"
 			(at 0 -30.48 0)
 			(effects
 				(font
@@ -20540,7 +20540,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "RJ45 magjack, 1000BASE-T, 1x1 tab-up, integrated 1CT:1CT magnetics with common-mode chokes, 0.1uF per chip-side centre tap to CTC (P1/P10), 75R Bob Smith terminations + 1nF/2kV to SHIELD, OCL 350uH min (8mA), 2250Vdc isolation, LEDs yellow (left, P13+/P14-, Vf 2.1V typ) / green (right, P11+/P12-, Vf 2.2V typ) at 20mA max, -40..+85C, THT 15.75x21.5x13.8mm, Pulse JXD1-0001NL"
+		(property "Description" "RJ45 magjack, 1000BASE-T, 1x1 tab-up, integrated 1CT:1CT magnetics with common-mode chokes, chip-side centre taps tied together inside to P10 (CT), 0.1uF from each to P1 (CT_CAP), 75R Bob Smith terminations + 1nF/2kV to SHIELD, OCL 350uH min (8mA), 2250Vdc isolation, LEDs yellow (left, P13+/P14-, Vf 2.1V typ) / green (right, P11+/P12-, Vf 2.2V typ) at 20mA max, -40..+85C, THT 15.75x21.5x13.8mm, Pulse JXD1-0001NL"
 			(at 0 -50.8 0)
 			(effects
 				(font
@@ -21169,7 +21169,7 @@
 			(pin passive line
 				(at -12.7 -22.86 0)
 				(length 2.54)
-				(name "CTC"
+				(name "CT_CAP"
 					(effects
 						(font
 							(size 0.9906 0.9906)
@@ -21187,7 +21187,7 @@
 			(pin passive line
 				(at -12.7 -25.4 0)
 				(length 2.54)
-				(name "CTC"
+				(name "CT"
 					(effects
 						(font
 							(size 0.9906 0.9906)

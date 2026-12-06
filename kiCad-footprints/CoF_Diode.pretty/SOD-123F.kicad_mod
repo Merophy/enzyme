@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "SOD-123F / SOD-123FL diode, onsemi case 498 recommended land (2x 1.25x1.22 mm, 4.20 mm overall); pad 1 = cathode")
+	(descr "SOD-123F / SOD-123FL diode, onsemi case 498 recommended land (2x 1.25x1.22 mm, 4.20 mm overall); pad 1 = cathode; tight courtyard +/-2.15 x +/-0.95 (pads +/-2.10, body +/-0.90), cathode bar under the body next to pad 1")
 	(tags "D_SOD-123F")
 	(property "Reference" "REF**"
 		(at -0.127 -1.905 0)
@@ -56,8 +56,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -2.35 -1.15)
-		(end -2.35 1.15)
+		(start -2.15 -0.95)
+		(end -2.15 0.95)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -66,8 +66,8 @@
 		(uuid "9db52d3a-cf68-4495-8973-2a807753916d")
 	)
 	(fp_line
-		(start -2.35 -1.15)
-		(end 2.35 -1.15)
+		(start -2.15 -0.95)
+		(end 2.15 -0.95)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -76,8 +76,8 @@
 		(uuid "8740e3dc-5a4d-4a03-9717-f720bafbf300")
 	)
 	(fp_line
-		(start 2.35 -1.15)
-		(end 2.35 1.15)
+		(start 2.15 -0.95)
+		(end 2.15 0.95)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -86,8 +86,8 @@
 		(uuid "304fb53d-2c0f-456a-8daf-59ee25f93145")
 	)
 	(fp_line
-		(start 2.35 1.15)
-		(end -2.35 1.15)
+		(start 2.15 0.95)
+		(end -2.15 0.95)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -232,8 +232,8 @@
 	)
 	(embedded_fonts no)
 	(fp_line
-		(start -2.4 -0.7)
-		(end -2.4 0.7)
+		(start -0.6 -0.55)
+		(end -0.6 0.55)
 		(stroke
 			(width 0.15)
 			(type default)

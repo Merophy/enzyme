@@ -1,12 +1,12 @@
 (footprint "C-0402"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 -0.8 0)
+		(at 0 -1.1 0)
 		(layer "F.SilkS")
-		(uuid "d57dcfee-5058-4fc2-a68b-05f9a48f685b")
+		(uuid "648154dc-c115-46a8-8258-5f9b8101d803")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -17,7 +17,7 @@
 	(property "Value" "C-0402"
 		(at 0 1.2 0)
 		(layer "F.Fab")
-		(uuid "03c52831-5dc5-43c5-a442-8d23643b46fb")
+		(uuid "cdd9506f-1fb6-4904-a6e5-7616966506a7")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bf6dcb79-f7ff-49ec-9e6f-b9902e560ea4")
+		(uuid "d8c40c44-7eef-417a-9657-9711afcf7614")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fcd8dadf-2d85-4d32-ba21-13be83cc9368")
+		(uuid "3dc458c3-7257-41ed-96f6-5ed2b6e71f16")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -49,80 +49,61 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -0.1 -0.25)
-		(end 0.1 -0.25)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "a1823eb2-fb0d-4ed8-8b96-04184ac3a9d5")
-	)
-	(fp_line
-		(start -0.1 0.25)
-		(end 0.1 0.25)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "29e78086-2175-405e-9ba3-c48766d2f50c")
-	)
-	(fp_line
-		(start -0.85 -0.4)
-		(end 0.85 -0.4)
+		(start -0.75 -0.35)
+		(end 0.75 -0.35)
 		(stroke
 			(width 0.025)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "aa14c3bd-4acc-4908-9d28-228585a22a9d")
+		(uuid "dcd428d8-c776-4202-a348-a246c8d9835a")
 	)
 	(fp_line
-		(start -0.85 0.4)
-		(end -0.85 -0.4)
+		(start -0.75 0.35)
+		(end -0.75 -0.35)
 		(stroke
 			(width 0.025)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "94a873dc-af67-4ef9-8159-1f7c93eeb3d7")
+		(uuid "01fa1ed6-e1d2-4300-9d41-e3378c63a484")
 	)
 	(fp_line
-		(start 0.85 -0.4)
-		(end 0.85 0.4)
+		(start 0.75 -0.35)
+		(end 0.75 0.35)
 		(stroke
 			(width 0.025)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "4c8eb964-bdf4-44de-90e9-e2ab82dd5313")
+		(uuid "a7fbd9f3-82fa-4257-b8d9-cd0f58db98cd")
 	)
 	(fp_line
-		(start 0.85 0.4)
-		(end -0.85 0.4)
+		(start 0.75 0.35)
+		(end -0.75 0.35)
 		(stroke
 			(width 0.025)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "9bb20359-0f8b-45bc-9d38-6626ed3a939d")
+		(uuid "6b853920-3df4-4507-8ed8-529b465cbce4")
 	)
 	(pad "1" smd roundrect
-		(at -0.5 0)
+		(at -0.4 0)
 		(size 0.6 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "e857610b-4434-4144-b04e-43c1ebdc5ceb")
+		(uuid "d6c08ca7-774c-40e7-98d4-c70805b3cf6a")
 	)
 	(pad "2" smd roundrect
-		(at 0.5 0)
+		(at 0.4 0)
 		(size 0.6 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "2d210a96-f81f-42a9-8bf4-1b43c11086f3")
+		(uuid "7dda7eb6-e66d-4e87-b30b-c180047ca2ec")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/enzyme/kiCad-solids/Capacitors/C-0402-1005.step"

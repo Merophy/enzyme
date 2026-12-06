@@ -2,7 +2,7 @@
 	(version 20260206)
 	(generator "kicad-footprint-generator")
 	(layer "F.Cu")
-	(descr "WSON-6 2x2mm 0.65mm pitch, EP 1x1.6mm (TI DRV0006A: TPS70950DRVR), KiCad stock land")
+	(descr "WSON-6 2x2mm 0.65mm pitch, EP 1x1.6mm (TI DRV0006A: TPS70950DRVR), TI DRV0006A example land: 0.45x0.3 pads at +/-0.975, also TPS3808G33DRV")
 	(tags "WSON NoLead")
 	(property "Reference" "REF**"
 		(at 0 -1.95 0)
@@ -38,7 +38,7 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -1.33 -1.1)
+		(start -1.45 -1.1)
 		(end -1.25 -1.1)
 		(stroke
 			(width 0.05)
@@ -47,8 +47,8 @@
 		(layer "F.CrtYd")
 	)
 	(fp_line
-		(start -1.33 1.1)
-		(end -1.33 -1.1)
+		(start -1.45 1.1)
+		(end -1.45 -1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -75,7 +75,7 @@
 	)
 	(fp_line
 		(start -1.25 1.1)
-		(end -1.33 1.1)
+		(end -1.45 1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -102,7 +102,7 @@
 	)
 	(fp_line
 		(start 1.25 -1.1)
-		(end 1.33 -1.1)
+		(end 1.45 -1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -128,8 +128,8 @@
 		(layer "F.CrtYd")
 	)
 	(fp_line
-		(start 1.33 -1.1)
-		(end 1.33 1.1)
+		(start 1.45 -1.1)
+		(end 1.45 1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -137,7 +137,7 @@
 		(layer "F.CrtYd")
 	)
 	(fp_line
-		(start 1.33 1.1)
+		(start 1.45 1.1)
 		(end 1.25 1.1)
 		(stroke
 			(width 0.05)
@@ -183,38 +183,38 @@
 		(roundrect_rratio 0.25)
 	)
 	(pad "1" smd roundrect
-		(at -0.8875 -0.65)
-		(size 0.375 0.4)
+		(at -0.975 -0.65)
+		(size 0.45 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
 	(pad "2" smd roundrect
-		(at -0.8875 0)
-		(size 0.375 0.4)
+		(at -0.975 0)
+		(size 0.45 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
 	(pad "3" smd roundrect
-		(at -0.8875 0.65)
-		(size 0.375 0.4)
+		(at -0.975 0.65)
+		(size 0.45 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
 	(pad "4" smd roundrect
-		(at 0.8875 0.65)
-		(size 0.375 0.4)
+		(at 0.975 0.65)
+		(size 0.45 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
 	(pad "5" smd roundrect
-		(at 0.8875 0)
-		(size 0.375 0.4)
+		(at 0.975 0)
+		(size 0.45 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
 	(pad "6" smd roundrect
-		(at 0.8875 -0.65)
-		(size 0.375 0.4)
+		(at 0.975 -0.65)
+		(size 0.45 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)

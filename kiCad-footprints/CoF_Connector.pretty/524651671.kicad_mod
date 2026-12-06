@@ -1,7 +1,7 @@
 (footprint "524651671" (version 20211014) (generator pcbnew)
   (layer "F.Cu")
   (tedit 62247056)
-  (attr through_hole)
+  (attr smd)
   (fp_text reference "REF**" (at 0 -3.1) (layer "F.SilkS")
     (effects (font (size 0.6 0.6) (thickness 0.1)))
     (tstamp 988758bf-9d3b-4782-82e0-2d41204f4051)

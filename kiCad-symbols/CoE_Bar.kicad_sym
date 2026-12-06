@@ -46,7 +46,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMT copper bar 17x3x2.8mm, red copper, bright tin plated, 0.3mm pad margin on every side"
+		(property "Description" "SMT copper bar 17x3x2.8mm, red copper, bright tin plated; 0.2mm pad margin per side, place side by side at 3.3mm pitch to form a busbar"
 			(at 0 -7.62 0)
 			(effects
 				(font

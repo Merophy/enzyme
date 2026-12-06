@@ -50,7 +50,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(fp_line
 		(start -0.3 -0.6)
 		(end 0.3 -0.6)
