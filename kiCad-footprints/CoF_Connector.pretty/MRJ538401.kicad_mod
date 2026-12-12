@@ -1,0 +1,268 @@
+(footprint "MRJ538401"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Amphenol MRJ538401 rugged RJ45, IP67 sealed mated and unmated, panel mount from inside (silicone gasket, 2x 4-40 UNC), right angle THT, 8 contacts + 2 LEDs, unshielded; holes per Amphenol P-MRJ-53XX-X1 rev G recommended PCB layout (contacts and LEDs 0.90, locating pegs 2.00 NPTH); origin = midpoint of the locating holes, opening towards -y; PCB edge at most 3.75 mm in front of the locating holes, panel inside face 6.50 mm in front")
+	(tags "RJ45 8P8C ethernet jack IP67 sealed rugged panel gasket LED Amphenol MRJ538401")
+	(property "Reference" "REF**"
+		(at 0 13 0)
+		(layer "F.SilkS")
+		(uuid "e5fcb430-9342-4a7d-8636-bdd139d08fd9")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MRJ538401"
+		(at 0 14.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75e7b11a-5b67-4a24-83a5-eb75f00f64d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f7512676-6b40-4bd7-93b9-6713986977d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ac6cf705-4a1e-4c1d-a82c-9da0ab7fdefe")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -8 -15.4) (xy 8 -15.4) (xy 8 -6.5) (xy 14.5 -6.5) (xy 14.5 -4) (xy 8 -4) (xy 8 11.72) (xy -8 11.72) (xy -8 -4) (xy -14.5 -4) (xy -14.5 -6.5) (xy -8 -6.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f7dfad98-99ba-407d-93c2-1ec3b2502efa")
+	)
+	(fp_line
+		(start -14.5 -3.75)
+		(end 14.5 -3.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "c8c64200-9446-43fb-8924-227f4b637256")
+	)
+	(fp_text user "PCB edge max"
+		(at 0 -3.25 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "23f7290e-c0c4-4ad3-8aca-b5b9c6dc05c9")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_line
+		(start -16 -6.5)
+		(end 16 -6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "838a2ab0-c3e8-4d68-af49-2cdf028b9bee")
+	)
+	(fp_text user "panel inside face (gasket)"
+		(at 0 -7.1 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "881a4813-cd49-44dc-ae9a-7226c2b44ec0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+			(xy -7.75 -15.65) (xy 7.75 -15.65) (xy 8.25 -15.15) (xy 8.25 -6.75) (xy 14.25 -6.75) (xy 14.75 -6.25) (xy 14.75 -4.25) (xy 14.25 -3.75) (xy 8.5 -3.75) (xy 8.5 11.22) (xy 7.75 11.97) (xy -7.75 11.97) (xy -8.5 11.22) (xy -8.5 -3.75) (xy -14.25 -3.75) (xy -14.75 -4.25) (xy -14.75 -6.25) (xy -14.25 -6.75) (xy -8.25 -6.75) (xy -8.25 -15.15)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a9521226-c9ce-4173-aa51-b1460dc3feac")
+	)
+	(fp_poly
+		(pts
+			(xy 5.545 8) (xy 6.345 7.55) (xy 6.345 8.45) (xy 5.545 8)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d697c49b-b1fa-4320-b62e-0ad19eca31a7")
+	)
+	(pad "1" thru_hole rect
+		(at 4.445 8)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d574b34e-8f03-41a9-b2af-62afa7b8fe3e")
+	)
+	(pad "2" thru_hole circle
+		(at 3.175 10.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e4416f96-54fd-493f-897d-6fd7b2bc2a4c")
+	)
+	(pad "3" thru_hole circle
+		(at 1.905 8)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8c991921-3e43-466a-8c59-bfd3aadabab2")
+	)
+	(pad "4" thru_hole circle
+		(at 0.635 10.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "84b61dad-f9a3-40b6-9479-9b09da7da897")
+	)
+	(pad "5" thru_hole circle
+		(at -0.635 8)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dd2a693a-494f-4014-9d7f-9eff71b80895")
+	)
+	(pad "6" thru_hole circle
+		(at -1.905 10.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "61852b10-c2a8-43ae-85e8-46abaf871f98")
+	)
+	(pad "7" thru_hole circle
+		(at -3.175 8)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7225e5fe-e822-4adc-ae62-46efc7573acb")
+	)
+	(pad "8" thru_hole circle
+		(at -4.445 10.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "190ba21f-ce43-435b-b911-85895d7fde7f")
+	)
+	(pad "9" thru_hole circle
+		(at -6.53 4)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a952bb5-1c19-4123-a775-2510398bb27b")
+	)
+	(pad "10" thru_hole circle
+		(at -3.99 4)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "111b005b-fbce-4a2d-ba42-81d3b7ad935c")
+	)
+	(pad "11" thru_hole circle
+		(at 3.99 4)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "39c07f7e-48e4-46fb-8eed-2facfb701184")
+	)
+	(pad "12" thru_hole circle
+		(at 6.53 4)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4ff7bb95-d6eb-4b2d-a57a-1aa6fbc5d73c")
+	)
+	(pad "" np_thru_hole circle
+		(at -5 0)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "381f4cd7-ecc4-47c9-8d06-4bb0d1e33bab")
+	)
+	(pad "" np_thru_hole circle
+		(at 5 0)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "afbdd16d-c1f9-46b8-94a8-a97d66aa5dc0")
+	)
+	(model "${KIPRJMOD}/enzyme/kiCad-solids/Connectors/MRJ538401.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/../enzyme/kiCad-solids/Connectors/MRJ538401.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

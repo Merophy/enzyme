@@ -1,0 +1,89 @@
+(footprint "L-13.5-12.5"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SMD power inductor 13.5x12.5 mm, Bourns SRP1265A recommended layout: pads 3.1x5.0, 8.0 mm gap, 14.2 mm overall")
+	(tags "Inductor SMD Bourns SRP1265A")
+	(property "Reference" "REF**"
+		(at 0 -7.0 0)
+		(layer "F.SilkS")
+		(uuid "94c1544e-c8be-42d1-9736-1295f22d61d0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "L-13.5-12.5"
+		(at 0 7.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e861228e-a2af-40d9-a58d-92f39d838164")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -5.55 0)
+		(size 3.1 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "4907f923-4d42-4fbd-ab0c-050ad61028c6")
+	)
+	(pad "2" smd roundrect
+		(at 5.55 0)
+		(size 3.1 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "1c071e1a-b0f6-4689-9c7f-3bd509b6b7e1")
+	)
+	(fp_poly
+		(pts (xy -6.75 -6.25) (xy 6.75 -6.25) (xy 6.75 6.25) (xy -6.75 6.25))
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f3e719dd-d624-40d5-a70a-301d7ea0f64b")
+	)
+	(fp_poly
+		(pts (xy -7.05 -6.5) (xy 7.05 -6.5) (xy 7.35 -6.2) (xy 7.35 6.2) (xy 7.05 6.5) (xy -7.05 6.5) (xy -7.35 6.2) (xy -7.35 -6.2))
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3ee14aa3-b1a9-4732-b374-bfcee6443824")
+	)
+	(model "${KIPRJMOD}/enzyme/kiCad-solids/Inductors/L-13.5x12.5x6.4mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 0.96875)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/../enzyme/kiCad-solids/Inductors/L-13.5x12.5x6.4mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 0.96875)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)
